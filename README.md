@@ -12,13 +12,13 @@ These are the only allowed take-home assignments (meaning they can be collaborat
 
 ## Textbook Complete References – IEEE Citation Style
 ### Mathematics textbooks
-\[1\] W. L. Briggs, L. Cochran, B. Gillett, and E. Schulz, Calculus, 3rd ed. Hoboken, NJ, USA: Pearson, 2022. \[Online\]. Available: [Pearson – Calculus](https://www.pearson.com/en-us/subject-catalog/p/calculus/P200000006133/9780134765631
-\[2\] I. Savov, No Bullshit Guide to Linear Algebra, 2nd ed., v2.2. Minireference Co., Oct. 25, 2020. \[Online\]. Available: [No Bullshit Guide to Linear Algebra](https://minireference.com/).
-\[3\] S. J. Colley and S. Cañez, Vector Calculus, 5th ed. Pearson, 2022. \[Online\]. Available: [Pearson – Vector Calculus](https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574).
+- \[1\] W. L. Briggs, L. Cochran, B. Gillett, and E. Schulz, Calculus, 3rd ed. Hoboken, NJ, USA: Pearson, 2022. \[Online\]. Available: [Pearson – Calculus](https://www.pearson.com/en-us/subject-catalog/p/calculus/P200000006133/9780134765631
+- \[2\] I. Savov, No Bullshit Guide to Linear Algebra, 2nd ed., v2.2. Minireference Co., Oct. 25, 2020. \[Online\]. Available: [No Bullshit Guide to Linear Algebra](https://minireference.com/).
+- \[3\] S. J. Colley and S. Cañez, Vector Calculus, 5th ed. Pearson, 2022. \[Online\]. Available: [Pearson – Vector Calculus](https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574).
 ### Physics textbooks
-\[4\] P. G. Hewitt, Conceptual Physics, 12th ed. Boston, MA, USA: Pearson, 2015. \[Online\]. Available: [Pearson – Conceptual Physics](https://www.pearson.com/).
-\[5\] R. A. Serway and J. W. Jewett, Physics for Scientists and Engineers with Modern Physics, 10th ed. Boston, MA, USA: Cengage Learning, 2019. \[Online\]. Available: [Cengage – Physics for Scientists and Engineers](https://www.cengage.com/).
-\[6\] H. D. Young and R. A. Freedman, University Physics with Modern Physics, 15th ed. Pearson, 2020. \[Online\]. Available: [Pearson – University Physics](https://www.pearson.com/).
+- \[4\] P. G. Hewitt, Conceptual Physics, 12th ed. Boston, MA, USA: Pearson, 2015. \[Online\]. Available: [Pearson – Conceptual Physics](https://www.pearson.com/).
+- \[5\] R. A. Serway and J. W. Jewett, Physics for Scientists and Engineers with Modern Physics, 10th ed. Boston, MA, USA: Cengage Learning, 2019. \[Online\]. Available: [Cengage – Physics for Scientists and Engineers](https://www.cengage.com/).
+- \[6\] H. D. Young and R. A. Freedman, University Physics with Modern Physics, 15th ed. Pearson, 2020. \[Online\]. Available: [Pearson – University Physics](https://www.pearson.com/).
 
 ### Contact
 Feel free to pm me (VictoriaRaven) if you want to use my code under a specific license and without needing to fork my repository.
