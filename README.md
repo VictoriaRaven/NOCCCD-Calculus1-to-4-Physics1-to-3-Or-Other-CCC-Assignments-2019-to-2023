@@ -11,13 +11,13 @@ These are the only allowed take-home assignments (meaning they can be collaborat
 
 ## Textbook Complete References – IEEE Citation Style
 ### Mathematics textbooks
-\[1\] W. L. Briggs, L. Cochran, B. Gillett, and E. Schulz, Calculus, 3rd ed. Hoboken, NJ, USA: Pearson, 2022. \[Online\]. Available: [Pearson – Calculus](<https://www.pearson.com/en-us/subject-catalog/p/calculus/P200000006133/9780134765631?utm_source=chatgpt.com>).
-\[2\] I. Savov, No Bullshit Guide to Linear Algebra, 2nd ed., v2.2. Minireference Co., Oct. 25, 2020. \[Online\]. Available: [No Bullshit Guide to Linear Algebra](<https://minireference.com/?utm_source=chatgpt.com>).
-\[3\] S. J. Colley and S. Cañez, Vector Calculus, 5th ed. Pearson, 2022. \[Online\]. Available: [Pearson – Vector Calculus](<https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574?utm_source=chatgpt.com>).
+\[1\] W. L. Briggs, L. Cochran, B. Gillett, and E. Schulz, Calculus, 3rd ed. Hoboken, NJ, USA: Pearson, 2022. \[Online\]. Available: [Pearson – Calculus](https://www.pearson.com/en-us/subject-catalog/p/calculus/P200000006133/9780134765631
+\[2\] I. Savov, No Bullshit Guide to Linear Algebra, 2nd ed., v2.2. Minireference Co., Oct. 25, 2020. \[Online\]. Available: [No Bullshit Guide to Linear Algebra](https://minireference.com/).
+\[3\] S. J. Colley and S. Cañez, Vector Calculus, 5th ed. Pearson, 2022. \[Online\]. Available: [Pearson – Vector Calculus](https://www.pearson.com/en-us/subject-catalog/p/vector-calculus/P200000007574).
 ### Physics textbooks
-\[4\] P. G. Hewitt, Conceptual Physics, 12th ed. Boston, MA, USA: Pearson, 2015. \[Online\]. Available: [Pearson – Conceptual Physics](<https://www.pearson.com/?utm_source=chatgpt.com>).
-\[5\] R. A. Serway and J. W. Jewett, Physics for Scientists and Engineers with Modern Physics, 10th ed. Boston, MA, USA: Cengage Learning, 2019. \[Online\]. Available: [Cengage – Physics for Scientists and Engineers](<https://www.cengage.com/?utm_source=chatgpt.com>).
-\[6\] H. D. Young and R. A. Freedman, University Physics with Modern Physics, 15th ed. Pearson, 2020. \[Online\]. Available: [Pearson – University Physics](<https://www.pearson.com/?utm_source=chatgpt.com>).
+\[4\] P. G. Hewitt, Conceptual Physics, 12th ed. Boston, MA, USA: Pearson, 2015. \[Online\]. Available: [Pearson – Conceptual Physics](https://www.pearson.com/).
+\[5\] R. A. Serway and J. W. Jewett, Physics for Scientists and Engineers with Modern Physics, 10th ed. Boston, MA, USA: Cengage Learning, 2019. \[Online\]. Available: [Cengage – Physics for Scientists and Engineers](https://www.cengage.com/).
+\[6\] H. D. Young and R. A. Freedman, University Physics with Modern Physics, 15th ed. Pearson, 2020. \[Online\]. Available: [Pearson – University Physics](https://www.pearson.com/).
 
 ### Contact
 Feel free to pm me (VictoriaRaven) if you want to use my code under a specific license and without needing to fork my repository.
@@ -26,10 +26,16 @@ Feel free to pm me (VictoriaRaven) if you want to use my code under a specific l
 
   - **Victoria Lee** - *provided by the README* -
     [VictoriaRaven](https://github.com/VictoriaRaven)
-
-See also the list of
-[contributors](https://github.com/VictoriaRaven/Legal-Studies-IRAC-Python-Generator/main/README.md)
-who participated in this project.
+    
+## Some other GitHub repositories related to my Cypress Community College studies 2019-2023) that also overlap with UMGC in 2024: 
+- [VictoriaRaven's NASA NCAS Experience Community College 2022](https://github.com/VictoriaRaven/NCAS-NASA-missions-personal-CC)
+- [VictoriaRaven's Statistics and Probability College Codes - Assignments](https://github.com/VictoriaRaven/Statistics-Probability-JupyterNotebooks-Python)
+- [VictoriaRaven's Mathematics Codes Community College and UMGC](https://github.com/VictoriaRaven/Mathematics_Calculators_Codes_NOCCCD_and_UMGC)
+- [VictoriaRaven's Physics Codes Community College and UMGC](https://github.com/VictoriaRaven/Physics_Codes_UMGC)
+- [VictoriaRaven's Python Codes Community College](https://github.com/VictoriaRaven/Python_Codes_NOCCCD)
+- [VictoriaRaven's Wallpaper editor personal Community College](https://github.com/VictoriaRaven/wallpaper-editor-personal)
+- [VictoriaRaven's HTML Codes HS and Community College](https://github.com/VictoriaRaven/HTML-codes)
+- [VictoriaRaven's Computer Architecture Princeton Coursera UMGC and CCC](https://github.com/VictoriaRaven/Computer-Architecture-Princeton-Coursera-)
 
 ## Acknowledgments
 
